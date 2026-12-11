@@ -1,0 +1,10 @@
+[project]
+name = "ia-trilha"
+version = "0.1.0"
+description = "Trilha autodidata de Engenharia de IA"
+requires-python = ">=3.12"
+dependencies = [
+    "ollama",
+    "google-genai",
+    "python-dotenv",
+]

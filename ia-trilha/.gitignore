@@ -1,0 +1,18 @@
+# Segredos: nunca vão para o GitHub
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor e sistema
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Dados e modelos pesados
+data/raw/
+*.gguf
+*.safetensors
