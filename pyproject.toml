@@ -2,4 +2,9 @@
 name = "ia-trilha"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["ollama", "google-genai", "python-dotenv"]
+dependencies = [
+    "ollama",
+    "google-genai",
+    "python-dotenv",
+    "ipykernel>=7.4.0",
+]
