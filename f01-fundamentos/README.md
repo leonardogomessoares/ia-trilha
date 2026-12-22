@@ -78,3 +78,18 @@ No teste da janela de contexto, o modelo não conseguiu identificar o código se
 
 Concluí que uma temperatura mais baixa favorece a consistência das respostas, enquanto temperaturas mais altas favorecem a diversidade. Também aprendi que uma janela de contexto maior não garante que o modelo consiga recuperar corretamente todas as informações presentes no texto.
 
+
+## Conclusao da F1
+
+| Tarefa | llama3.2:3b | gemma3:4b | Gemini 3.5 Flash-Lite |
+|---|---|---|---|
+| Explicacao | 2 | 5 | 5 |
+| Extracao JSON | 3 | 5 | 5 |
+| Raciocinio (SLA) | 2 | 1 | 2 |
+| Tempo medio | ~17 s | ~20 s | ~2 s |
+
+- Nenhum modelo acertou o calculo do SLA (13h40): LLM gera texto provavel, nao calcula. Para contas, usar ferramentas (function calling).
+- Para extracao, o gemma3:4b local empatou com o Gemini a custo zero.
+- O Gemini foi 7 a 15x mais rapido (GPU na nuvem x CPU local).
+- O custo e o tempo vem mais dos tokens de saida do que dos de entrada: pedir respostas curtas.
+- Respostas erradas podem parecer convincentes: preciso de avaliacao automatica (evals).
